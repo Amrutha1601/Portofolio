@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amrutha R | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#111827;
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+section{
+padding:90px 10%;
+}
+
+.home{
+display:flex;
+justify-content:space-between;
+align-items:center;
+min-height:100vh;
+flex-wrap:wrap;
+}
+
+.home-text{
+flex:1;
+}
+
+.home-text h3{
+font-size:28px;
+}
+
+.home-text h1{
+font-size:60px;
+color:#38bdf8;
+margin:15px 0;
+}
+
+.home-text h2{
+font-size:28px;
+margin-bottom:20px;
+}
+
+.home-text p{
+max-width:600px;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+padding:12px 28px;
+background:#38bdf8;
+color:white;
+text-decoration:none;
+border-radius:30px;
+margin-top:25px;
+margin-right:10px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#0284c7;
+}
+
+.profile{
+flex:1;
+display:flex;
+justify-content:center;
+}
+
+.profile img{
+width:320px;
+height:320px;
+object-fit:cover;
+border-radius:50%;
+border:6px solid #38bdf8;
+box-shadow:0 0 30px rgba(56,189,248,.5);
+}
+
+.title{
+text-align:center;
+font-size:38px;
+margin-bottom:40px;
+color:#38bdf8;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:12px;
+margin-bottom:25px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#38bdf8;
+padding:10px;
+text-align:center;
+border-radius:20px;
+font-weight:600;
+}
+
+footer{
+background:#111827;
+padding:20px;
+text-align:center;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:10px;
+}
+
+.home{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+.home-text h1{
+font-size:40px;
+}
+
+.profile img{
+width:250px;
+height:250px;
+margin-bottom:30px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Amrutha R</div>
+
+<nav>
+
+<a href="#about">About</a>
+
+<a href="#skills">Skills</a>
+
+<a href="#education">Education</a>
+
+<a href="#experience">Experience</a>
+
+<a href="#projects">Projects</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="home">
+
+<div class="home-text">
+
+<h3>Hello, I'm</h3>
+
+<h1>Amrutha R</h1>
+
+<h2>Java Full Stack Developer</h2>
+
+<p>
+
+Java Full Stack Developer with knowledge of Java, Spring Boot,
+Spring MVC, Hibernate, MySQL, HTML, CSS and JavaScript.
+Passionate about building responsive web applications and learning
+new technologies.
+
+</p>
+
+<a href="./Amrutha_R_Resume.pdf" download class="btn">
+📄 Download Resume
+</a>
+
+<a href="#contact" class="btn">
+Contact Me
+</a>
+
+</div>
+
+<div class="profile">
+
+<img src="./Amrutha R.jpg" alt="Amrutha">
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="card">
+
+<p>
+
+I am a Computer Science Engineering graduate (2025) from Government Engineering College with a CGPA of 8.5. I completed Java Full Stack training at JSpiders and a Java Full Stack internship at Robowaves Pvt. Ltd. I enjoy solving real-world problems and developing web applications using Java technologies.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="grid">
+
+<div class="skill">Java</div>
+
+<div class="skill">Spring Boot</div>
+
+<div class="skill">Spring MVC</div>
+
+<div class="skill">Hibernate</div>
+
+<div class="skill">MySQL</div>
+
+<div class="skill">HTML</div>
+
+<div class="skill">CSS</div>
+
+<div class="skill">JavaScript</div>
+
+<div class="skill">Git</div>
+
+<div class="skill">GitHub</div>
+
+<div class="skill">VS Code</div>
+
+<div class="skill">Eclipse</div>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="title">Education</h2>
+
+<div class="card">
+
+<h3>Bachelor of Engineering (Computer Science)</h3>
+
+<p>
+
+Government Engineering College<br>
+
+2021 - 2025<br>
+
+CGPA : 8.50
+
+</p>
+
+</div>
+
+</section>
+
+<section id="experience">
+
+<h2 class="title">Experience</h2>
+
+<div class="card">
+
+<h3>Java Full Stack Intern</h3>
+
+<p>
+
+Robowaves Pvt. Ltd., Bangalore
+
+</p>
+
+<ul>
+
+<li>Built Java Spring Boot applications.</li>
+
+<li>Created responsive web pages using HTML, CSS and JavaScript.</li>
+
+<li>Worked with MySQL database and SQL queries.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>📚 Online Book Store</h3>
+
+<p>
+
+Developed using Java, Spring Boot, Spring MVC, Hibernate, MySQL, HTML, CSS, JavaScript and Thymeleaf.
+
+Features include Login, Registration, Book Search, Cart and Order Management.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>😴 Driver Drowsiness Detection</h3>
+
+<p>
+
+Built using Python, OpenCV and Dlib to detect driver fatigue and alert the user.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>💰 Expense Tracker</h3>
+
+<p>
+
+Developed using Java, SQL, HTML, CSS and JavaScript for managing income and expenses.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact</h2>
+
+<div class="card">
+
+<p><b>Email :</b> amruthaammu10251@gmail.com</p>
+
+<p><b>Phone :</b> +91 9035899330</p>
+
+<p><b>LinkedIn :</b> linkedin.com/in/amrutha-r-177bb6278</p>
+
+<p><b>Location :</b> Karnataka, India</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 Amrutha R | Java Full Stack Developer
+
+</p>
+
+</footer>
+
+<script>
+
+const sections=document.querySelectorAll("section");
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity="1";
+
+entry.target.style.transform="translateY(0px)";
+
+}
+
+});
+
+});
+
+sections.forEach(section=>{
+
+section.style.opacity="0";
+
+section.style.transform="translateY(50px)";
+
+section.style.transition="1s";
+
+observer.observe(section);
+
+});
+
+</script>
+
+</body>
+</html>
